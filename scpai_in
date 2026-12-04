@@ -1,0 +1,1 @@
+scp -r Shun.Liu@dtn-ursa.fairmont.rdhpcs.noaa.gov:/scratch4/NCEPDEV/fv3-cam/Shun.Liu/rrfs_autofix/$1 .
