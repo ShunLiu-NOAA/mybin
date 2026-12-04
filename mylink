@@ -715,7 +715,7 @@ export dcomn=/lfs/h3/emc/lam/noscrub/emc.lam/ptmp/com/rrfs/v1.0
 export dstmpn=/lfs/h3/emc/lam/noscrub/emc.lam/stmp
 
 alias cdstmpn='cd $dstmpn'
-alias cdlogn='cd $dlogn'
+alias cdlogn='cd /lfs/h3/emc/lam/noscrub/emc.lam/ptmp/output'
 alias cdprodn='cd $dprodn'
 alias cdcomn='cd $dcomn'
 
@@ -734,7 +734,7 @@ gitbase=/lfs/h2/emc/lam/noscrub/emc.lam/Shun.Liu/rrfs-workflow
 export drrfsg=${gitbase}
 alias cdrrfsg='cd $drrfsg'
 
-alias cdncorrfs='cd /lfs/h1/ops/para/packages/rrfs.v1.0.18'
+alias cdncorrfs='cd /lfs/h1/ops/para/packages/rrfs.v1.0.29'
 
 dlogr=/lfs/h3/emc/lam/noscrub/emc.lam/ptmp/submit/para/primary/00/rrfs/v1.0/00z/
 alias cdlogr='cd $dlogr'
