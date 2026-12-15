@@ -3,11 +3,13 @@
 #find $rrfsdir -type d -path '${rrfsdir}/rrfs_*' -mmin +180 -print >zzz
 
 #find $rrfsdir -type d -path '${rrfsdir}/rrfs_*' -mmin +600 -print >zzz
-rrfsdir=/lfs/f2/t2o/ptmp/emc/para/stmp
+#rrfsdir=/lfs/f2/t2o/ptmp/emc/para/stmp
+#rrfsdir=/lfs/h3/emc/lam/noscrub/emc.lam/stmp/para
+rrfsdir=/lfs/h2/emc/stmp/emc.lam/para
 
 cd $rrfsdir
 
-for cyc in $(seq -w 00 17); do
+for cyc in $(seq -w 06 11); do
 rm -fr *_${cyc}.*.d*
 rm -fr *_${cyc}_v1.0_prod*
 done
