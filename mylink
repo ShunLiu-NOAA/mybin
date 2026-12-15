@@ -738,3 +738,7 @@ alias cdncorrfs='cd /lfs/h1/ops/para/packages/rrfs.v1.0.29'
 
 dlogr=/lfs/h3/emc/lam/noscrub/emc.lam/ptmp/submit/para/primary/00/rrfs/v1.0/00z/
 alias cdlogr='cd $dlogr'
+
+alias cdf2='cd /lfs/f2/t2o/ptmp/emc/emc.lam'
+alias cdai='cd /lfs/h2/emc/lam/noscrub/emc.lam/rrfs/nco/rrfs_autofix'
+
