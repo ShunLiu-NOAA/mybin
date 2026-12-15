@@ -1,0 +1,1 @@
+scp $1 emc.lam@dlogin06:$2
